@@ -1,0 +1,13 @@
+[2026-05-06 20:07:59] ============================================
+[2026-05-06 20:07:59] Iniciando script de automatización del sistema
+[2026-05-06 20:07:59] Directorio base: /home/leonel/devops-TP01
+[2026-05-06 20:07:59] ============================================
+[2026-05-06 20:07:59] === TAREA 1: Iniciando backup ===
+[2026-05-06 20:07:59] Backup completado en: /home/leonel/devops-TP01/backups/backup_2026-05-06_20-07-59 (0 archivos)
+[2026-05-06 20:07:59] === TAREA 2: Limpieza de archivos mayores a 7 días ===
+[2026-05-06 20:07:59] Limpieza completa. Archivos eliminados: 0
+[2026-05-06 20:07:59] === TAREA 3: Reporte de salud del sistema ===
+[2026-05-06 20:07:59] Reporte guardado en: /home/leonel/devops-TP01/logs/reporte_2026-05-06_20-07-59.txt
+[2026-05-06 20:07:59] ============================================
+[2026-05-06 20:07:59] Todas las tareas completadas exitosamente
+[2026-05-06 20:07:59] ============================================

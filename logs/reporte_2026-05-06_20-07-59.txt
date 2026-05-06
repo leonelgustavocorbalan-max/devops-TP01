@@ -1,0 +1,22 @@
+===============================
+  REPORTE DE SALUD — 2026-05-06_20-07-59
+===============================
+
+--- CPU ---
+Uso CPU: 0.0%
+
+--- MEMORIA ---
+Total: 3.8Gi | Usado: 1.1Gi | Libre: 1.9Gi
+
+--- DISCO ---
+Total: 25G | Usado: 13G | Libre: 11G | Uso: 55%
+
+--- PROCESOS TOP 5 (por CPU) ---
+/usr/bin/gnome-shell CPU: 3.8%
+/bin/bash            CPU: 2.9%
+/usr/libexec/gnome-terminal-server CPU: 0.5%
+/usr/bin/pipewire    CPU: 0.4%
+/usr/libexec/ibus-extension-gtk3 CPU: 0.3%
+
+--- UPTIME ---
+ 20:07:59 up 9 min,  1 user,  load average: 0.08, 0.21, 0.19
